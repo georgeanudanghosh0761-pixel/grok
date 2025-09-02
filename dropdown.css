@@ -1,0 +1,103 @@
+/* Reset */
+ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav {
+  background-color: #adf40948;
+  font-family: Arial, sans-serif;
+}
+.ul-00{
+  display:inline-block;
+  
+}
+.ul1 > li {
+  display: inline-block;
+  position: relative;
+}
+
+.ul1 > li > a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  background-color: #0e1ecc65;
+}
+
+.ul1 > li > a:hover {
+  background-color: #a3c859;
+}
+
+/* First-level dropdown */
+.ul2 {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  display: none;
+  min-width: 100px;
+  z-index: 1000;
+}
+
+.ul2 li {
+  position: relative;
+  border-top:2px solid red;
+}
+
+.ul2 li a {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ul2 li a:hover {
+  background-color: #1f0202;
+}
+
+/* Show .ul2 on hover */
+.ul1 li:hover > .ul2 {
+  display: block;
+  padding-top: 2px;
+}
+
+/* Second-level dropdown (.ul3) */
+.ul3 {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: #555;
+  display: none;
+  min-width: 100px;
+  z-index: 1000;
+}
+
+.ul3 li a {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  border-left:2px solid yellow;
+}
+
+.ul3 li a:hover {
+  background-color: #666;
+}
+
+/* Show .ul3 on hover */
+.ul2 li:hover > .ul3 {
+  display: block;
+}
+
+/* Fixing the hover gap issue */
+.ul2, .ul3 {
+  transition: all 0.2s ease;
+}
+
+.ul2 li {
+  position: relative;
+}
